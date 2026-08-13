@@ -1,0 +1,12 @@
+# Core Data Processing & Manipulation
+pandas==2.2.0
+numpy==1.26.4
+
+# Dashboard Framework & UI
+streamlit==1.32.0
+
+# Data Visualization
+plotly==5.19.0
+
+# Statistical Analysis (Used in HR dashboard for Z-Scores)
+scipy==1.12.0
